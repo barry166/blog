@@ -3,7 +3,9 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "build": "hexo generate",
+    "build": "node tools/build-multilang.mjs",
+    "build:zh": "hexo generate --config _config.yml",
+    "build:en": "node tools/build-multilang.mjs --english-only",
     "clean": "hexo clean",
     "deploy": "hexo deploy",
     "import:harness-agent": "node tools/import-tiny-claw-tutorials.mjs",

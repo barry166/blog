@@ -13,11 +13,11 @@ timezone: Asia/Shanghai
 
 # URL
 ## 部署后替换为实际域名
-url: https://solkatt.me
+url: https://www.solkatt.me
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:
-  trailing_index: true
+  trailing_index: false
   trailing_html: true
 
 # Directory

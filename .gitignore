@@ -9,3 +9,4 @@ _multiconfig.yml
 
 .spec-workflow
 .omx/
+.multilang-workspace/

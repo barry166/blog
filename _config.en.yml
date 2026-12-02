@@ -1,0 +1,89 @@
+# English site configuration. The main site keeps using _config.yml.
+title: Barry's Blog
+subtitle: 'AI Agent / Frontend / Engineering'
+description: Barry's technical blog about AI agents, Python, frontend engineering, and personal projects.
+keywords: AI Agent, Python, frontend engineering, Hexo, technical blog
+author: Barry
+language: en
+timezone: Asia/Shanghai
+
+url: https://www.solkatt.me/en
+root: /en/
+permalink: :year/:month/:day/:title/
+permalink_defaults:
+pretty_urls:
+  trailing_index: false
+  trailing_html: true
+
+source_dir: source-en
+public_dir: .multilang-public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+
+new_post_name: :title.md
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: false
+relative_link: false
+future: true
+syntax_highlighter: highlight.js
+highlight:
+  line_number: true
+  auto_detect: false
+  tab_replace: ''
+  wrap: true
+  hljs: false
+prismjs:
+  preprocess: true
+  line_number: true
+  tab_replace: ''
+
+index_generator:
+  path: ''
+  per_page: 10
+  order_by: -date
+
+default_category: uncategorized
+category_map:
+tag_map:
+per_page: 10
+pagination_dir: page
+meta_generator: true
+
+theme: butterfly
+theme_config:
+  language: en
+  favicon: /img/favicon.png
+
+search:
+  path: search.xml
+  field: post
+  content: true
+  format: html
+
+sitemap:
+  path:
+    - sitemap.xml
+
+feed:
+  type: atom
+  path: atom.xml
+  limit: 20
+  hub:
+  content: true
+  content_limit:
+  content_limit_delim: ' '
+  order_by: -date
+
+deploy:
+  type: ''

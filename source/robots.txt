@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://solkatt.me/sitemap.xml
+Sitemap: https://www.solkatt.me/sitemap.xml
+Sitemap: https://www.solkatt.me/en/sitemap.xml

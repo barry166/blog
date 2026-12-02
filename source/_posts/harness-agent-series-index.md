@@ -13,8 +13,6 @@ keywords:
 comments: false
 ---
 
-# 从零实现 Harness Agent 系列目录
-
 这套系列记录如何从零实现一个可控、可恢复、可观察的 Harness Agent。它以 `tiny-claw` 为例，覆盖 Python CLI、模型 Provider、ReAct 主循环、受控工具系统、会话记忆、Plan Mode、飞书集成、人工审批、Subagent 与运行追踪。
 
 如果你正在把 Agent 原型推进到真实工程项目，可以按顺序阅读；如果只关心某个模块，也可以直接跳到对应章节。
