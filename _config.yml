@@ -28,7 +28,10 @@ archive_dir: archives
 category_dir: categories
 code_dir: downloads/code
 i18n_dir: :lang
+# 搜索引擎站点验证文件需要原样输出，不能套用主题模板
 skip_render:
+  - google*.html
+  - baidu_verify_*.html
 
 # Writing
 new_post_name: :title.md
