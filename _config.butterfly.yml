@@ -130,16 +130,13 @@ post_meta:
 index_site_info_top:
 index_top_img_height:
 
-# 打字机副标题（使用一言 API）
+# 打字机副标题，轮播内容由 home-subtitle.js 提供
 subtitle:
   enable: true
   effect: true
   typed_option:
     loop: true
-  source: 1
-  sub:
-    - "欢迎来到 Barry's Blog"
-    - "记录技术与生活"
+  source: false
 
 index_layout: 3
 
@@ -590,6 +587,7 @@ inject:
     - <link rel="stylesheet" href="/css/custom.css">
   bottom:
     - <script src="/js/custom.js"></script>
+    - <script src="/js/home-subtitle.js"></script>
 
 # CDN 设置
 CDN:
