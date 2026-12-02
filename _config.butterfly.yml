@@ -24,8 +24,8 @@ menu:
     分类: /categories/ || fas fa-folder-open
   关于: /about/ || fas fa-heart
   语言||fas fa-language:
-    简体中文: / || fas fa-globe
-    English: /en/ || fas fa-e
+    简体中文: /?lang=zh || fas fa-globe
+    English: /en/?lang=en || fas fa-e
 
 # --------------------------------------
 # 代码块设置
@@ -541,6 +541,10 @@ note:
 pjax:
   enable: true
   exclude:
+    - /
+    - /?lang=zh
+    - /en/../?lang=zh
+    - /en/?lang=en
 
 aplayerInject:
   enable: false

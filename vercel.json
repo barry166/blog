@@ -1,5 +1,9 @@
 {
   "buildCommand": "npm run build",
   "outputDirectory": "public",
-  "installCommand": "npm install"
+  "installCommand": "npm install",
+  "proxy": {
+    "entrypoint": "proxy.js",
+    "matcher": ["/", "/en", "/en/"]
+  }
 }

@@ -8,8 +8,9 @@ hexo.extend.filter.register('before_generate', () => {
     Categories: '/categories/ || fas fa-folder-open',
     About: '/about/ || fas fa-heart',
     'Language||fas fa-language': {
-      '简体中文': 'https://www.solkatt.me/ || fas fa-globe',
-      English: 'https://www.solkatt.me/en/ || fas fa-e'
+      // Butterfly prefixes internal menu links with the English site root.
+      '简体中文': '../?lang=zh || fas fa-globe',
+      English: '/?lang=en || fas fa-e'
     }
   }
 }, 100)
