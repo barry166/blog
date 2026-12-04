@@ -64,6 +64,12 @@ theme: butterfly
 theme_config:
   language: en
   favicon: /img/favicon.png
+  aside:
+    card_announcement:
+      content: >-
+        I’m Barry, an AI agent engineer. Here I collect my articles on agent
+        architecture, tool calling, context management, and reliability testing.
+        I also write about what I learn turning prototypes into working systems.
 
 search:
   path: search.xml

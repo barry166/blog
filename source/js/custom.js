@@ -34,11 +34,34 @@
     }
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', mountHomeBannerVideo)
-  } else {
-    mountHomeBannerVideo()
+  function mountHomeAuthorEmail() {
+    const icons = document.querySelector('#page-header.full_page + #content-inner .card-info-social-icons')
+    if (!icons || icons.querySelector('a[href^="mailto:"]')) return
+
+    const label = document.documentElement.lang.startsWith('en') ? 'Email me' : '发邮件'
+    const link = document.createElement('a')
+    link.className = 'social-icon'
+    link.href = 'mailto:solkatt.one@gmail.com'
+    link.title = label
+    link.setAttribute('aria-label', label)
+
+    const icon = document.createElement('i')
+    icon.className = 'fas fa-envelope'
+    icon.setAttribute('aria-hidden', 'true')
+    link.append(icon)
+    icons.append(link)
   }
 
-  document.addEventListener('pjax:complete', mountHomeBannerVideo)
+  function mountHomeFeatures() {
+    mountHomeBannerVideo()
+    mountHomeAuthorEmail()
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', mountHomeFeatures)
+  } else {
+    mountHomeFeatures()
+  }
+
+  document.addEventListener('pjax:complete', mountHomeFeatures)
 })()

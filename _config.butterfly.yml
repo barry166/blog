@@ -225,7 +225,7 @@ aside:
       link: https://github.com/barry166
   card_announcement:
     enable: true
-    content: This is my Blog
+    content: 我是 Barry，一名 AI Agent 工程师。这里是我的 AI 技术专辑，分享 Agent 架构、工具调用、上下文管理与可靠性测试的实践，也记录我如何把原型做成可用的系统。
   card_recent_post:
     enable: true
     limit: 5
